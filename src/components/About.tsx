@@ -3,9 +3,9 @@ import { User, Code2, BrainCircuit, Database } from 'lucide-react';
 
 export default function About() {
   const cards = [
-    { icon: <Code2 size={24} />, title: "Full-Stack web", desc: "Crafting end-to-end web apps" },
-    { icon: <BrainCircuit size={24} />, title: "Machine Learning", desc: "Predictive models & data science" },
-    { icon: <Database size={24} />, title: "Backend Systems", desc: "PHP, Flask, MySQL architectures" }
+    { icon: <Code2 size={24} />, title: "Full-Stack Web Apps", desc: "React.js, Node.js, Express.js, FastAPI & Flask" },
+    { icon: <BrainCircuit size={24} />, title: "AI/ML Integration", desc: "EfficientNet, XGBoost, Whisper, SHAP & Optuna" },
+    { icon: <Database size={24} />, title: "APIs & Databases", desc: "RESTful APIs, JWT Auth, MySQL & MongoDB Atlas" }
   ];
 
   return (
@@ -38,10 +38,10 @@ export default function About() {
               </h3>
               <div className="space-y-4 text-gray-400 text-lg leading-relaxed">
                 <p>
-                  My objective is to secure a challenging position in a reputable organization to continually expand my learning, knowledge, and capabilities. 
+                  Computer Science Engineering undergraduate with hands-on experience building full-stack web applications using React.js, Node.js, Express.js, FastAPI, and Flask.
                 </p>
                 <p>
-                  I am driven by the desire to proactively utilize and refine my technical understanding and interpersonal skills. Through dedication and analytical thinking, my ultimate goal is to contribute effectively to the progressive growth and success of the organization I am part of.
+                  Skilled in RESTful API design, JWT authentication, database design (MySQL, MongoDB), and integrating AI/ML models into production-style applications. Fast learner looking to grow as a software developer by building scalable, user-focused products in a collaborative engineering team.
                 </p>
               </div>
             </div>

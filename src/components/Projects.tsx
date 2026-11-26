@@ -6,21 +6,21 @@ import { FaGithub } from 'react-icons/fa';
 const projects = [
   {
     id: 1,
-    title: "Accentrix – AI Pronunciation Coach",
-    category: "AI & Fullstack Microservices",
-    image: "https://images.unsplash.com/photo-1589254065878-42c9da997008?q=80&w=1000&auto=format&fit=crop",
-    tech: ["React.js", "Node.js", "FastAPI", "MongoDB", "OpenAI Whisper"],
-    desc: "Full-stack AI pronunciation platform. Integrated OpenAI Whisper for real-time speech analysis, multilingual pronunciation feedback, and progress tracking. Implemented JWT authentication, browser audio processing, and scalable microservice architecture.",
+    title: "RetinaVision AI — Cardiovascular Disease Risk Prediction",
+    category: "Dual-Modal AI & Healthcare",
+    image: "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?q=80&w=1000&auto=format&fit=crop",
+    tech: ["Python", "FastAPI", "TensorFlow/Keras", "EfficientNet", "Scikit-learn", "OpenCV", "SHAP", "Hugging Face", "Three.js", "Vite", "ReportLab"],
+    desc: "End-to-end AI-based cardiovascular risk screening system using retinal fundus images and clinical features. Built a two-stage pipeline with OpenCV retinal image validation and EfficientNet + Logistic Regression weighted fusion, AI explainability via Grad-CAM, SHAP, BioGPT, and zero-shot NLI, an interactive Vite + Three.js frontend over FastAPI REST APIs, and automated clinic-style PDF reports.",
     github: "https://github.com/SuhasSakri",
     demo: "https://suhas-portfolio-flax.vercel.app"
   },
   {
     id: 2,
-    title: "GrowRight – AI Health & Nutrition Platform",
-    category: "Fullstack AI Web App",
-    image: "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?q=80&w=1000&auto=format&fit=crop",
-    tech: ["PHP", "MySQL", "Groq AI API", "JavaScript", "Bootstrap"],
-    desc: "AI-powered healthcare platform featuring personalized nutrition recommendations, gamification, and an admin dashboard. Integrated Groq AI API, secure session management, and SQL injection prevention.",
+    title: "Accentrix — AI Pronunciation Coach",
+    category: "AI & Full-Stack Microservices",
+    image: "https://images.unsplash.com/photo-1589254065878-42c9da997008?q=80&w=1000&auto=format&fit=crop",
+    tech: ["React.js", "Node.js", "Express.js", "FastAPI", "MongoDB Atlas", "OpenAI Whisper", "JWT"],
+    desc: "Full-stack AI pronunciation coaching platform built on a scalable microservices architecture using React.js, Node.js, Express.js, FastAPI, and MongoDB Atlas. Integrated OpenAI Whisper for real-time speech-to-text processing applying Word Error Rate (WER) and Levenshtein Distance for word-level accuracy analysis, with JWT auth, bcrypt hashing, and secure RESTful APIs.",
     github: "https://github.com/SuhasSakri",
     demo: "https://suhas-portfolio-flax.vercel.app"
   },
@@ -29,8 +29,18 @@ const projects = [
     title: "Laptop Price Predictor & Recommender",
     category: "Machine Learning & Flask API",
     image: "https://images.unsplash.com/photo-1550745165-9bc0b252726f?q=80&w=1000&auto=format&fit=crop",
-    tech: ["Python", "Flask", "Streamlit", "scikit-learn", "JavaScript"],
-    desc: "Trained a Random Forest Regressor model on 1,000+ laptop records for accurate price prediction. Developed Flask APIs, recommendation features, responsive frontend, and deployed the application.",
+    tech: ["Python", "Flask", "Streamlit", "scikit-learn", "Pandas", "NumPy", "HTML5", "CSS3"],
+    desc: "Full-stack ML web app to predict laptop prices and recommend options. Trained and deployed a Random Forest Regressor with scikit-learn on 1,000+ laptop records using feature engineering and preprocessing, with RESTful API endpoints powered by Pandas and NumPy; deployed on Render.",
+    github: "https://github.com/SuhasSakri",
+    demo: "https://suhas-portfolio-flax.vercel.app"
+  },
+  {
+    id: 4,
+    title: "GrowRight — AI Health & Nutrition Platform",
+    category: "Full-Stack Health Web App",
+    image: "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?q=80&w=1000&auto=format&fit=crop",
+    tech: ["PHP", "MySQL", "HTML5", "CSS3", "JavaScript", "Bootstrap"],
+    desc: "Full-stack health and nutrition platform for children featuring a relational MySQL schema and dashboards for BMI calculation, fitness routines, and progress tracking. Implemented role-based authentication, PHP password_hash() security, prepared statements against SQL injection, and CRUD-based admin/user management.",
     github: "https://github.com/SuhasSakri",
     demo: "https://suhas-portfolio-flax.vercel.app"
   }

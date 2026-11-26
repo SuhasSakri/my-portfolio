@@ -18,14 +18,14 @@ export default function Skills() {
   const skillGroups = [
     {
       category: "Programming",
-      title: "Core Languages",
+      title: "Programming Languages",
       icon: <Terminal className="text-neon-blue" size={24} />,
       skills: [
-        { name: "Python", level: "Advanced", desc: "AI models, FastAPI, Flask, Data Science" },
+        { name: "Python", level: "Advanced", desc: "AI/ML pipelines, FastAPI, Flask, data preprocessing" },
         { name: "Java", level: "Advanced", desc: "Object-oriented software & data structures" },
-        { name: "JavaScript", level: "Advanced", desc: "Full-stack web & asynchronous Node.js" },
-        { name: "PHP", level: "Proficient", desc: "Backend web architecture & MySQL integration" },
-        { name: "C / C++", level: "Proficient", desc: "System fundamentals & memory allocation" },
+        { name: "JavaScript", level: "Advanced", desc: "Full-stack React.js & Node.js applications" },
+        { name: "PHP", level: "Proficient", desc: "Server-side web apps, auth & MySQL integration" },
+        { name: "C / C++", level: "Proficient", desc: "System fundamentals & algorithmic problem solving" },
       ]
     },
     {
@@ -33,50 +33,52 @@ export default function Skills() {
       title: "Frontend Engineering",
       icon: <Sparkles className="text-neon-purple" size={24} />,
       skills: [
-        { name: "React.js", level: "Advanced", desc: "Dynamic UIs, hooks & modern SPA design" },
-        { name: "HTML5 & CSS3", level: "Advanced", desc: "Semantic markup, flexbox, grid & animations" },
-        { name: "Bootstrap", level: "Proficient", desc: "Responsive web layouts & UI components" },
+        { name: "React.js", level: "Advanced", desc: "Component architecture, hooks & interactive SPAs" },
+        { name: "HTML5 & CSS3", level: "Advanced", desc: "Semantic markup, responsive layouts & animations" },
+        { name: "Bootstrap", level: "Proficient", desc: "Responsive dashboards & UI component systems" },
+        { name: "Vite & Three.js", level: "Proficient", desc: "Fast frontend builds & interactive 3D workflows" },
       ]
     },
     {
       category: "Backend",
-      title: "Backend & REST APIs",
+      title: "Backend & APIs",
       icon: <Cpu className="text-neon-cyan" size={24} />,
       skills: [
-        { name: "Node.js & Express", level: "Advanced", desc: "Scalable backend services & JWT auth" },
-        { name: "FastAPI", level: "Advanced", desc: "High-performance Python microservices" },
-        { name: "Flask", level: "Proficient", desc: "RESTful web APIs & ML model integration" },
+        { name: "Node.js & Express.js", level: "Advanced", desc: "RESTful API design, JWT auth & bcrypt security" },
+        { name: "FastAPI", level: "Advanced", desc: "High-performance Python AI/ML microservices" },
+        { name: "Flask", level: "Proficient", desc: "REST API endpoints & ML model serving" },
+        { name: "Microservices & REST", level: "Advanced", desc: "REST API integration & scalable service design" },
       ]
     },
     {
       category: "AI/ML",
-      title: "Artificial Intelligence & ML",
+      title: "AI & ML Integration",
       icon: <Sparkles className="text-amber-400" size={24} />,
       skills: [
-        { name: "OpenAI Whisper", level: "Advanced", desc: "Real-time speech recognition & NLP" },
-        { name: "Groq AI API", level: "Advanced", desc: "Llama 3 LLM integration & fast inference" },
-        { name: "Scikit-learn", level: "Advanced", desc: "Random Forest & predictive modeling" },
-        { name: "Pandas & NumPy", level: "Advanced", desc: "Data processing, cleaning & analytics" },
+        { name: "Scikit-learn, XGBoost, LightGBM & CatBoost", level: "Advanced", desc: "Ensemble modeling, Random Forest & Optuna tuning" },
+        { name: "TensorFlow/Keras & EfficientNetB3", level: "Advanced", desc: "Dual-modal deep learning, OpenCV & Grad-CAM" },
+        { name: "OpenAI Whisper & Groq API", level: "Advanced", desc: "Speech-to-text (WER/Levenshtein) & LLM inference" },
+        { name: "SHAP, Hugging Face, Pandas & NumPy", level: "Advanced", desc: "BioGPT, zero-shot NLI & explainable AI analytics" },
       ]
     },
     {
       category: "Databases",
-      title: "Database Management",
+      title: "Database Design",
       icon: <Database className="text-emerald-400" size={24} />,
       skills: [
-        { name: "MongoDB", level: "Advanced", desc: "NoSQL schema design & microservice state" },
-        { name: "MySQL", level: "Advanced", desc: "Relational queries, indexing & session data" },
+        { name: "MySQL", level: "Advanced", desc: "Relational schema design & SQL-safe prepared statements" },
+        { name: "MongoDB Atlas", level: "Advanced", desc: "CRUD operations, aggregation pipelines & cloud state" },
       ]
     },
     {
       category: "Tools",
-      title: "Developer Ecosystem",
+      title: "Tools & Platforms",
       icon: <Wrench className="text-sky-400" size={24} />,
       skills: [
-        { name: "Git & GitHub", level: "Advanced", desc: "Version control & CI/CD workflows" },
-        { name: "Postman", level: "Advanced", desc: "API testing, debugging & payload design" },
-        { name: "VS Code & Streamlit", level: "Advanced", desc: "IDE optimization & fast ML demos" },
-        { name: "Android Studio & WAMP", level: "Proficient", desc: "Mobile tooling & local server stacks" },
+        { name: "Git & GitHub", level: "Advanced", desc: "Version control & collaborative engineering workflows" },
+        { name: "Postman & VS Code", level: "Advanced", desc: "REST API testing, debugging & development setup" },
+        { name: "Streamlit & ReportLab", level: "Advanced", desc: "Interactive ML demos & automated PDF reports" },
+        { name: "WAMP & Android Studio", level: "Proficient", desc: "Local PHP/MySQL stacks & mobile tooling" },
       ]
     }
   ];

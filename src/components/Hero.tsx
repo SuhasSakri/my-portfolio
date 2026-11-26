@@ -20,25 +20,25 @@ const suhas: Engineer = {
   degree: "B.E. Computer Science",
   cgpa: 8.7,
   specialization: [
-    "AI Speech Recognition",
-    "Full-Stack Microservices",
-    "Machine Learning Models"
+    "Full-Stack Web Apps",
+    "RESTful APIs & Microservices",
+    "Production AI/ML Integration"
   ]
 };`,
     stack: `{
-  "ai_ml": ["OpenAI Whisper", "Groq AI", "Scikit-learn"],
-  "frontend": ["React.js", "HTML5/CSS3", "Bootstrap"],
-  "backend": ["Node.js", "FastAPI", "Flask", "PHP"],
-  "databases": ["MongoDB", "MySQL"],
-  "languages": ["Java", "Python", "JavaScript", "C++"]
+  "ai_ml": ["TensorFlow/Keras", "EfficientNetB3", "XGBoost", "Scikit-learn", "OpenAI Whisper", "Groq API"],
+  "frontend": ["React.js", "HTML5/CSS3", "Bootstrap", "Vite + Three.js"],
+  "backend": ["Node.js", "Express.js", "FastAPI", "Flask", "PHP"],
+  "databases": ["MySQL", "MongoDB Atlas"],
+  "languages": ["Python", "Java", "JavaScript", "PHP", "C/C++"]
 }`,
     status: `$ suhas --status
-● Status: READY_FOR_HIRE
-● Projects: Accentrix, GrowRight, Price Predictor
+● Role: Aspiring Software Developer
+● Projects: RetinaVision AI, Accentrix, Laptop Predictor, GrowRight
 ● Academics: Jain College of Engineering (8.7 CGPA)
 ● Contact: suhassakri2@gmail.com
 
-$ systemctl status ai-services
+$ systemctl status fullstack-ai
 ● Active: running (0 errors)`
   };
 
@@ -58,7 +58,7 @@ $ systemctl status ai-services
     }, 20);
 
     return () => clearInterval(interval);
-  }, [activeTab]);
+  }, [activeTab, currentCode.length]);
 
   const handleCopy = () => {
     navigator.clipboard.writeText(currentCode);
@@ -252,7 +252,7 @@ export default function Hero() {
               transition={{ duration: 0.7, delay: 0.4 }}
               className="text-xl sm:text-2xl md:text-3xl text-gray-400 font-mono"
             >
-              &gt; Computer Science Engineer & AI Full-Stack Developer
+              &gt; Computer Science Engineering Student | Aspiring Software Developer
               <span className="animate-pulse text-neon-blue">_</span>
             </motion.h2>
 
@@ -262,7 +262,7 @@ export default function Hero() {
               transition={{ duration: 0.7, delay: 0.6 }}
               className="max-w-xl text-gray-400 text-base sm:text-lg leading-relaxed"
             >
-              Building scalable AI-powered applications, machine learning microservices, and modern web platforms with React, FastAPI, Node.js, and Python.
+              Building scalable, user-focused full-stack web applications with React.js, Node.js, Express.js, FastAPI, and Flask — integrating RESTful APIs, JWT auth, MySQL/MongoDB, and production-style AI/ML models.
             </motion.p>
 
             <motion.div 

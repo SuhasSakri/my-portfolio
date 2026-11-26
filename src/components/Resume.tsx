@@ -24,33 +24,50 @@ export default function Resume() {
 
   const selectedProjects = [
     {
-      title: "Accentrix – AI Pronunciation Coach",
-      tech: "React, Node.js, FastAPI, MongoDB, OpenAI Whisper, JWT",
+      title: "RetinaVision AI — Cardiovascular Disease Risk Prediction",
+      tech: "Python, FastAPI, TensorFlow/Keras, EfficientNet, Scikit-learn, OpenCV, SHAP, Hugging Face, Three.js, Vite, ReportLab",
       bullets: [
-        "Developed a full-stack AI pronunciation platform using React, Node.js, FastAPI and MongoDB.",
-        "Integrated OpenAI Whisper for real-time speech analysis, multilingual pronunciation feedback and progress tracking.",
-        "Implemented JWT authentication, browser audio processing and scalable microservice architecture."
+        "Developed an end-to-end AI-based cardiovascular risk screening system using retinal fundus images and clinical features.",
+        "Built a two-stage pipeline with OpenCV-based retinal image validation and EfficientNet + Logistic Regression for dual-modal risk prediction using weighted fusion.",
+        "Implemented AI explainability using Grad-CAM, SHAP, BioGPT, and zero-shot NLI to provide interpretable risk factors and clinical insights.",
+        "Developed FastAPI REST APIs and an interactive Vite + Three.js frontend with a multi-step screening workflow and real-time prediction results.",
+        "Automated generation of clinic-style PDF reports containing risk assessment, retinal scans, Grad-CAM heatmaps, SHAP charts, and clinical summaries."
       ]
     },
     {
-      title: "GrowRight – AI Health & Nutrition Platform",
-      tech: "PHP, MySQL, Groq AI API, JavaScript, Bootstrap",
+      title: "Accentrix — AI Pronunciation Coach",
+      tech: "React.js, Node.js, Express.js, FastAPI, MongoDB Atlas, OpenAI Whisper, JWT",
       bullets: [
-        "Built an AI-powered healthcare platform featuring personalized nutrition recommendations, gamification and an admin dashboard.",
-        "Integrated Groq AI, secure session management and SQL injection prevention."
+        "Built a full-stack AI pronunciation coaching platform using React.js, Node.js, Express.js, FastAPI, and MongoDB Atlas on a scalable microservices architecture.",
+        "Integrated OpenAI Whisper for real-time speech-to-text processing, applying Word Error Rate (WER) and Levenshtein Distance for word-level accuracy analysis; implemented JWT auth, bcrypt hashing, and secure RESTful APIs."
       ]
     },
     {
       title: "Laptop Price Predictor & Recommender",
-      tech: "Python, Flask, Streamlit, Scikit-learn, Random Forest",
+      tech: "Python, Flask, Streamlit, HTML5, CSS3, Scikit-learn, Pandas, NumPy",
       bullets: [
-        "Trained a Random Forest model on 1,000+ laptop records for accurate price prediction.",
-        "Developed Flask APIs, recommendation features, responsive frontend and deployed the application."
+        "Built a full-stack ML web app to predict laptop prices and recommend options using Python, Flask, Streamlit, HTML5, CSS3.",
+        "Trained and deployed a Random Forest Regressor with scikit-learn on 1,000+ laptop records, applying feature engineering and data preprocessing for accurate price estimation.",
+        "Implemented RESTful API endpoints for real-time prediction and recommendations using Pandas and NumPy; deployed on Render."
+      ]
+    },
+    {
+      title: "GrowRight — AI Health & Nutrition Platform",
+      tech: "PHP, MySQL, HTML5, CSS3, JavaScript, Bootstrap",
+      bullets: [
+        "Built a full-stack health and nutrition platform for children using PHP, MySQL, HTML5, CSS3, JavaScript, and Bootstrap; designed the relational schema and dashboards for BMI calculation, fitness routines, and progress tracking.",
+        "Implemented role-based authentication, PHP password_hash() security, prepared statements against SQL injection, and CRUD-based admin/user management."
       ]
     }
   ];
 
   const certifications = [
+    {
+      title: "Artificial Intelligence Fundamentals",
+      issuer: "IBM SkillsBuild",
+      date: "Aug 2026",
+      badge: "AI / ML"
+    },
     {
       title: "Google Analytics Certification (GA4)",
       issuer: "Google",
@@ -74,12 +91,12 @@ export default function Resume() {
   const languages = ["English", "Kannada", "Hindi"];
 
   const technicalCategories = [
-    { label: "Programming", items: ["Java", "Python", "JavaScript", "PHP", "C", "C++"] },
+    { label: "Programming Languages", items: ["Python", "Java", "JavaScript", "PHP", "C", "C++"] },
+    { label: "Databases", items: ["MySQL (schema design, prepared statements)", "MongoDB (Atlas, CRUD, aggregation)"] },
+    { label: "Backend & APIs", items: ["Node.js", "Express.js", "Flask", "FastAPI", "RESTful API design", "JWT authentication", "REST API integration", "Microservices architecture"] },
     { label: "Frontend", items: ["React.js", "HTML5", "CSS3", "Bootstrap"] },
-    { label: "Backend", items: ["Node.js", "Express.js", "Flask", "FastAPI"] },
-    { label: "AI/ML", items: ["Scikit-learn", "Pandas", "NumPy", "OpenAI Whisper", "Groq API"] },
-    { label: "Databases", items: ["MongoDB", "MySQL"] },
-    { label: "Tools", items: ["Git", "GitHub", "Postman", "VS Code", "Streamlit", "Android Studio", "WAMP"] }
+    { label: "AI/ML Integration", items: ["scikit-learn", "XGBoost", "LightGBM", "CatBoost", "EfficientNetB3", "Optuna", "OpenAI Whisper", "Groq API"] },
+    { label: "Tools & Platforms", items: ["Git", "GitHub", "Postman", "VS Code", "Streamlit", "WAMP", "Android Studio"] }
   ];
 
   return (
@@ -154,10 +171,14 @@ export default function Resume() {
               </div>
               
               <p className="text-gray-300 text-sm leading-relaxed mb-4">
-                Computer Science Engineering Student | AI & Full Stack Developer
+                Computer Science Engineering Student | Aspiring Software Developer
               </p>
 
               <div className="pt-4 border-t border-white/10 space-y-2.5 font-mono text-xs text-gray-400">
+                <div className="flex justify-between">
+                  <span>Location:</span>
+                  <span className="text-neon-cyan">Hubballi, Karnataka</span>
+                </div>
                 <div className="flex justify-between">
                   <span>Phone:</span>
                   <span className="text-neon-cyan">+91 9019258533</span>
@@ -179,16 +200,16 @@ export default function Resume() {
 
             {/* Tab Selector */}
             <div className="glass-card p-2 rounded-xl border border-white/10 flex flex-col gap-2">
-              {[
+              {([
                 { id: 'overview', label: 'Professional Summary', icon: <Briefcase size={16} /> },
                 { id: 'projects', label: 'Selected Projects', icon: <FolderGit2 size={16} /> },
                 { id: 'skills', label: 'Technical Expertise', icon: <Code2 size={16} /> },
                 { id: 'education', label: 'Education & Academic', icon: <GraduationCap size={16} /> },
                 { id: 'certifications', label: 'Certifications & Languages', icon: <Award size={16} /> },
-              ].map((tab) => (
+              ] as const).map((tab) => (
                 <button
                   key={tab.id}
-                  onClick={() => setActiveTab(tab.id as any)}
+                  onClick={() => setActiveTab(tab.id)}
                   className={`w-full px-4 py-3 rounded-lg font-mono text-sm flex items-center justify-between transition-all duration-300 ${
                     activeTab === tab.id
                       ? 'bg-neon-blue/20 text-neon-cyan border border-neon-cyan/40 font-semibold shadow-[0_0_10px_rgba(0,240,255,0.1)]'
@@ -238,7 +259,7 @@ export default function Resume() {
                       <Sparkles className="text-neon-cyan" size={24} /> Professional Summary
                     </h3>
                     <p className="text-gray-300 leading-relaxed text-base bg-white/5 p-5 rounded-xl border border-white/5">
-                      Computer Science Engineering undergraduate with hands-on experience in Artificial Intelligence, Machine Learning, and Full Stack Development. Experienced in building scalable web applications, REST APIs, AI-powered solutions, and data-driven systems using React, FastAPI, Flask, Node.js, Python, and MongoDB. Passionate about developing production-ready software, solving real-world problems, and continuously learning modern technologies.
+                      Computer Science Engineering undergraduate with hands-on experience building full-stack web applications using React.js, Node.js, Express.js, FastAPI, and Flask. Skilled in RESTful API design, JWT authentication, database design (MySQL, MongoDB), and integrating AI/ML models into production-style applications. Fast learner looking to grow as a software developer by building scalable, user-focused products in a collaborative engineering team.
                     </p>
                   </div>
 
@@ -246,20 +267,20 @@ export default function Resume() {
                     <h4 className="text-lg font-mono text-neon-cyan mb-4 uppercase tracking-wider">Key Highlights</h4>
                     <div className="grid sm:grid-cols-2 gap-4">
                       <div className="p-4 rounded-xl bg-white/5 border border-white/5 hover:border-neon-blue/40 transition-colors">
-                        <div className="text-neon-blue font-bold text-lg mb-1">AI Speech & NLP</div>
-                        <p className="text-gray-400 text-xs">Integrated OpenAI Whisper for real-time speech analysis & Groq AI for healthcare platforms.</p>
+                        <div className="text-neon-blue font-bold text-lg mb-1">Explainable AI & Deep Learning</div>
+                        <p className="text-gray-400 text-xs">Built RetinaVision AI with EfficientNet, OpenCV, Grad-CAM, SHAP, BioGPT, and Vite + Three.js.</p>
                       </div>
                       <div className="p-4 rounded-xl bg-white/5 border border-white/5 hover:border-neon-purple/40 transition-colors">
-                        <div className="text-neon-purple font-bold text-lg mb-1">Full Stack Development</div>
-                        <p className="text-gray-400 text-xs">Built production applications with React, Node.js, Express, FastAPI, Flask, PHP, MongoDB & MySQL.</p>
+                        <div className="text-neon-purple font-bold text-lg mb-1">Full-Stack & REST APIs</div>
+                        <p className="text-gray-400 text-xs">Developed microservices and secure web apps with React.js, Node.js, Express.js, FastAPI, Flask, PHP, MySQL & MongoDB Atlas.</p>
                       </div>
                       <div className="p-4 rounded-xl bg-white/5 border border-white/5 hover:border-neon-cyan/40 transition-colors">
-                        <div className="text-neon-cyan font-bold text-lg mb-1">Machine Learning Models</div>
-                        <p className="text-gray-400 text-xs">Trained Random Forest algorithms on 1,000+ data records with high accuracy.</p>
+                        <div className="text-neon-cyan font-bold text-lg mb-1">Speech & ML Systems</div>
+                        <p className="text-gray-400 text-xs">Integrated OpenAI Whisper (WER & Levenshtein Distance) and trained scikit-learn Random Forest models on 1,000+ records.</p>
                       </div>
                       <div className="p-4 rounded-xl bg-white/5 border border-white/5 hover:border-emerald-400/40 transition-colors">
                         <div className="text-emerald-400 font-bold text-lg mb-1">Academic Excellence</div>
-                        <p className="text-gray-400 text-xs">Consistently high academics (8.7 CGPA B.E. CSE, 91.8% II PUC, 89.28% SSLC).</p>
+                        <p className="text-gray-400 text-xs">Consistent academic performance (8.7 CGPA B.E. CSE, 91.8% II PUC, 89.28% SSLC) with 4 certifications.</p>
                       </div>
                     </div>
                   </div>
