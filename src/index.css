@@ -4,7 +4,7 @@
 
 @layer base {
   body {
-    @apply bg-neon-dark text-slate-300 font-sans antialiased overflow-x-hidden m-0 p-0;
+    @apply bg-neon-dark text-slate-300 font-sans antialiased m-0 p-0;
   }
   
   h1, h2, h3, h4, h5, h6 {
@@ -47,3 +47,23 @@
 ::-webkit-scrollbar-thumb:hover {
   background: #00f0ff; 
 }
+
+:focus-visible { outline: 2px solid #08f7fe; outline-offset: 3px; }
+[data-paused=true] * { animation-play-state: paused !important; }
+@media (prefers-reduced-motion: reduce) {
+  * { animation: none !important; transition: none !important; }
+}
+@media (max-width: 639px) {
+  main .container { padding-inline: 1.25rem; }
+  main section:not(#home) { padding-block: 4.5rem; }
+  main section:not(#home) h2 { font-size: clamp(1.65rem,8vw,2.25rem); }
+  #contact, #resume, #about, #projects { overflow-wrap: anywhere; }
+}
+.text-gray-500 { color: #a1aab9; }
+.reactor-controls button { min-height: 44px; }
+.tap-hint { display: none; }
+@media (pointer: coarse), (max-width: 767px) {
+  .tap-hint { display: inline; }
+  .mouse-hint { display: none; }
+}
+[data-frozen=true] canvas { visibility: hidden; }

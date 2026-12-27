@@ -152,12 +152,12 @@ export default function Resume() {
         </motion.div>
 
         {/* Main Content Grid */}
-        <div className="grid lg:grid-cols-12 gap-8">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8">
           
           {/* Navigation / Sidebar */}
           <motion.div 
-            initial={{ opacity: 0, x: -30 }}
-            whileInView={{ opacity: 1, x: 0 }}
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             className="lg:col-span-4 space-y-6"
           >
@@ -244,12 +244,12 @@ export default function Resume() {
 
           {/* Interactive Details Display */}
           <motion.div 
-            initial={{ opacity: 0, x: 30 }}
-            whileInView={{ opacity: 1, x: 0 }}
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             className="lg:col-span-8"
           >
-            <div className="glass-card p-8 rounded-2xl border border-white/10 min-h-[500px]">
+            <div className="glass-card p-4 sm:p-8 rounded-2xl border border-white/10 min-h-[500px]">
               
               {/* Tab 1: Overview */}
               {activeTab === 'overview' && (
@@ -365,7 +365,7 @@ export default function Resume() {
                     <div className="p-6 rounded-xl bg-white/5 border border-neon-purple/30 relative">
                       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-2">
                         <h4 className="text-xl font-bold text-white">B.E. Computer Science & Engineering</h4>
-                        <span className="px-3 py-1 bg-neon-purple/20 text-neon-purple rounded-full font-mono text-xs font-bold w-max">
+                        <span className="px-3 py-1 bg-neon-purple/20 text-neon-purple rounded-full font-mono text-xs font-bold max-w-full w-max">
                           2023 - 2027 | CGPA: 8.7
                         </span>
                       </div>
@@ -378,7 +378,7 @@ export default function Resume() {
                     <div className="p-6 rounded-xl bg-white/5 border border-white/10">
                       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-2">
                         <h4 className="text-lg font-bold text-white">II PUC</h4>
-                        <span className="px-3 py-1 bg-white/10 text-slate-300 rounded-full font-mono text-xs font-bold w-max">
+                        <span className="px-3 py-1 bg-white/10 text-slate-300 rounded-full font-mono text-xs font-bold max-w-full w-max">
                           91.8%
                         </span>
                       </div>
@@ -388,7 +388,7 @@ export default function Resume() {
                     <div className="p-6 rounded-xl bg-white/5 border border-white/10">
                       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-2">
                         <h4 className="text-lg font-bold text-white">SSLC</h4>
-                        <span className="px-3 py-1 bg-white/10 text-slate-300 rounded-full font-mono text-xs font-bold w-max">
+                        <span className="px-3 py-1 bg-white/10 text-slate-300 rounded-full font-mono text-xs font-bold max-w-full w-max">
                           89.28%
                         </span>
                       </div>
@@ -466,7 +466,7 @@ export default function Resume() {
               className="bg-neon-dark border border-white/20 w-full max-w-5xl h-[90vh] rounded-2xl flex flex-col overflow-hidden shadow-2xl relative"
             >
               {/* Modal Header */}
-              <div className="p-4 md:px-6 bg-black/60 border-b border-white/10 flex items-center justify-between">
+              <div className="p-4 md:px-6 bg-black/60 border-b border-white/10 flex flex-wrap gap-2 items-center justify-between">
                 <div className="flex items-center gap-3">
                   <FileText className="text-neon-cyan" size={22} />
                   <div>
@@ -485,7 +485,7 @@ export default function Resume() {
                   </a>
                   <button 
                     onClick={() => setIsPreviewOpen(false)}
-                    className="p-2 rounded-lg bg-white/10 text-gray-300 hover:text-white hover:bg-white/20 transition-colors"
+                    aria-label="Close resume preview" className="p-3 rounded-lg bg-white/10 text-gray-300 hover:text-white hover:bg-white/20 transition-colors"
                   >
                     <X size={20} />
                   </button>

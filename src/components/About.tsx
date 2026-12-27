@@ -22,21 +22,18 @@ export default function About() {
           <div className="h-px bg-gradient-to-r from-neon-purple/50 to-transparent flex-1 ml-4 hidden md:block"></div>
         </motion.div>
 
-        <div className="grid lg:grid-cols-2 gap-16 items-center">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 lg:gap-12 items-center">
           <motion.div
-            initial={{ opacity: 0, x: -50 }}
-            whileInView={{ opacity: 1, x: 0 }}
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
-            className="relative group"
+            className="rounded-2xl bg-gradient-to-br from-neon-cyan/50 via-white/10 to-neon-purple/50 p-px shadow-[0_0_32px_#08f7fe08]"
           >
-            {/* Glowing borders */}
-            <div className="absolute -inset-1 bg-gradient-to-r from-neon-blue to-neon-purple rounded-xl blur opacity-25 group-hover:opacity-75 transition duration-1000 group-hover:duration-200"></div>
-            
-            <div className="relative glass-card p-8 rounded-xl backdrop-blur-xl">
-              <h3 className="text-2xl font-mono text-white mb-4 flex items-center gap-2">
+            <div className="rounded-2xl bg-[#0d1119] p-5 sm:p-8">
+              <h3 className="text-xl sm:text-2xl font-mono text-white mb-4 flex items-center gap-2">
                 <span className="text-neon-cyan">&gt;</span> Purpose & Vision
               </h3>
-              <div className="space-y-4 text-gray-400 text-lg leading-relaxed">
+              <div className="space-y-5 text-slate-300 text-base sm:text-lg leading-7 sm:leading-8">
                 <p>
                   Computer Science Engineering undergraduate with hands-on experience building full-stack web applications using React.js, Node.js, Express.js, FastAPI, and Flask.
                 </p>
@@ -51,13 +48,13 @@ export default function About() {
             {cards.map((card, index) => (
               <motion.div
                 key={index}
-                initial={{ opacity: 0, x: 50 }}
-                whileInView={{ opacity: 1, x: 0 }}
+                initial={{ opacity: 0, y: 20 }}
+                whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ delay: index * 0.2 }}
-                className="glass-card p-6 rounded-xl flex items-center gap-6 hover:border-neon-blue/50 transition-colors duration-300 group cursor-default"
+                className="glass-card p-4 sm:p-6 rounded-xl flex items-center gap-3 sm:gap-6 hover:border-neon-blue/50 transition-colors duration-300 group cursor-default"
               >
-                <div className="p-4 rounded-full bg-white/5 text-neon-blue group-hover:text-neon-cyan group-hover:shadow-neon-cyan transition-all duration-300">
+                <div className="p-2 sm:p-4 rounded-full bg-white/5 text-neon-blue group-hover:text-neon-cyan group-hover:shadow-neon-cyan transition-all duration-300">
                   {card.icon}
                 </div>
                 <div>

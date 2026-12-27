@@ -46,7 +46,7 @@ export default function Contact() {
         setStatus('error');
         setErrorMessage('Failed to deliver message. You can also email directly to suhassakri2@gmail.com');
       }
-    } catch (err) {
+    } catch {
       setStatus('error');
       setErrorMessage('Network error. Please try again or send an email directly to suhassakri2@gmail.com');
     }
@@ -93,7 +93,7 @@ export default function Contact() {
           </p>
         </motion.div>
 
-        <div className="grid lg:grid-cols-3 gap-12">
+        <div className="grid grid-cols-1 lg:grid-cols-3 gap-12">
           
           {/* Left Column: Direct Contact Info */}
           <div className="lg:col-span-1 space-y-8 mt-4">
@@ -110,7 +110,7 @@ export default function Contact() {
                   {info.icon}
                 </div>
                 <div>
-                  <h4 className="text-sm font-mono text-gray-500 mb-1">{info.label}_</h4>
+                  <h3 className="text-sm font-mono text-gray-500 mb-1">{info.label}_</h3>
                   {info.href !== "#" ? (
                     <a href={info.href} className="text-white font-medium hover:text-neon-cyan transition-colors">
                       {info.value}
@@ -153,7 +153,7 @@ export default function Contact() {
           </div>
 
           {/* Right Column: Live Message Transmission Form */}
-          <div className="lg:col-span-2 glass-card p-8 md:p-12 rounded-2xl relative">
+          <div className="lg:col-span-2 glass-card p-4 sm:p-8 md:p-12 rounded-2xl relative">
             {/* Glowing corners */}
             <div className="absolute top-0 left-0 w-8 h-8 border-t-2 border-l-2 border-neon-cyan rounded-tl-2xl"></div>
             <div className="absolute top-0 right-0 w-8 h-8 border-t-2 border-r-2 border-neon-cyan rounded-tr-2xl"></div>
@@ -163,8 +163,8 @@ export default function Contact() {
             <form className="space-y-6" onSubmit={handleSubmit}>
               <div className="grid md:grid-cols-2 gap-6">
                 <div className="space-y-2">
-                  <label className="text-sm font-mono text-neon-blue block">NAME_</label>
-                  <input 
+                  <label htmlFor="contact-NAME" className="text-sm font-mono text-neon-blue block">NAME_</label>
+                  <input id="contact-NAME"
                     type="text" 
                     value={name}
                     onChange={(e) => setName(e.target.value)}
@@ -174,8 +174,8 @@ export default function Contact() {
                   />
                 </div>
                 <div className="space-y-2">
-                  <label className="text-sm font-mono text-neon-blue block">EMAIL_</label>
-                  <input 
+                  <label htmlFor="contact-EMAIL" className="text-sm font-mono text-neon-blue block">EMAIL_</label>
+                  <input id="contact-EMAIL"
                     type="email" 
                     value={email}
                     onChange={(e) => setEmail(e.target.value)}
@@ -187,8 +187,8 @@ export default function Contact() {
               </div>
               
               <div className="space-y-2">
-                <label className="text-sm font-mono text-neon-blue block">MESSAGE_</label>
-                <textarea 
+                <label htmlFor="contact-MESSAGE" className="text-sm font-mono text-neon-blue block">MESSAGE_</label>
+                <textarea id="contact-MESSAGE"
                   rows={5}
                   value={message}
                   onChange={(e) => setMessage(e.target.value)}

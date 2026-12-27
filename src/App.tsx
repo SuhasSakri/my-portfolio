@@ -1,3 +1,5 @@
+import { useState } from 'react'
+import { useReducedMotion, MotionConfig } from 'framer-motion'
 import Navbar from './components/Navbar';
 import Hero from './components/Hero';
 import About from './components/About';
@@ -9,15 +11,18 @@ import Contact from './components/Contact';
 import BackgroundAnimation from './components/BackgroundAnimation';
 
 function App() {
+  const reduced = useReducedMotion()
+  const [paused,setPaused] = useState(Boolean(reduced))
   return (
-    <div className="bg-neon-dark min-h-screen selection:bg-neon-blue/30 selection:text-neon-cyan text-slate-300 font-sans antialiased relative">
+    <MotionConfig reducedMotion={paused ? 'always' : 'user'}>
+    <div data-paused={paused} className="bg-neon-dark min-h-screen selection:bg-neon-blue/30 selection:text-neon-cyan text-slate-300 font-sans antialiased relative">
       {/* Animated Dark Theme Background */}
-      <BackgroundAnimation />
+      {!paused && <BackgroundAnimation />}
       
-      <Navbar />
+      <Navbar paused={paused} toggle={()=>setPaused(!paused)} />
       
       <main>
-        <Hero />
+        <Hero paused={paused} />
         <About />
         <Skills />
         <Experience />
@@ -32,6 +37,7 @@ function App() {
         </p>
       </footer>
     </div>
+    </MotionConfig>
   );
 }
 

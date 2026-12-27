@@ -70,6 +70,8 @@ export default function Projects() {
             <motion.div
               key={project.id}
               layoutId={`card-container-${project.id}`}
+              role="button" tabIndex={0}
+              onKeyDown={e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();setSelectedId(project.id)}}}
               onClick={() => setSelectedId(project.id)}
               initial={{ opacity: 0, scale: 0.9 }}
               whileInView={{ opacity: 1, scale: 1 }}
@@ -80,7 +82,7 @@ export default function Projects() {
             >
               <div className="relative h-48 overflow-hidden">
                 <div className="absolute inset-0 bg-neon-blue/20 group-hover:bg-transparent transition-colors z-10 duration-500"></div>
-                <motion.img 
+                <motion.img loading="lazy"
                   layoutId={`card-image-${project.id}`}
                   src={project.image} 
                   alt={project.title} 
@@ -112,12 +114,12 @@ export default function Projects() {
               <motion.div 
                 layoutId={`card-container-${selectedProject.id}`}
                 onClick={(e) => e.stopPropagation()}
-                className="bg-neon-dark border border-white/10 w-full max-w-3xl rounded-xl overflow-hidden shadow-2xl relative"
+                className="bg-neon-dark border border-white/10 w-full max-w-3xl max-h-[90dvh] rounded-xl overflow-y-auto shadow-2xl relative"
                 style={{ boxShadow: '0 0 50px rgba(0, 240, 255, 0.2)' }}
               >
-                <button 
+                <button aria-label="Close project"
                   onClick={() => setSelectedId(null)}
-                  className="absolute top-4 right-4 z-20 p-2 rounded-full bg-black/50 text-white hover:bg-neon-blue hover:text-black transition-colors"
+                  className="absolute top-4 right-4 z-20 p-3 rounded-full bg-black/50 text-white hover:bg-neon-blue hover:text-black transition-colors"
                 >
                   <X size={20} />
                 </button>
