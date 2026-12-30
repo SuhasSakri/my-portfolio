@@ -33,8 +33,19 @@ export default function Experience() {
           className="flex items-center gap-4 mb-20"
         >
           <GraduationCap className="text-neon-purple" size={32} />
-          <h2 className="text-4xl md:text-5xl font-bold">Education & <span className="text-transparent bg-clip-text bg-gradient-to-r from-neon-purple to-neon-blue">Background</span></h2>
+          <h2 className="text-4xl md:text-5xl font-bold">Experience & <span className="text-transparent bg-clip-text bg-gradient-to-r from-neon-purple to-neon-blue">Education</span></h2>
         </motion.div>
+
+        <article className="glass rounded-2xl p-6 mb-12">
+          <p className="text-sm font-mono text-neon-cyan">Remote | Sep 2026 to Oct 2026</p>
+          <h3 className="text-xl font-bold text-white mt-2">Artificial Intelligence Intern, Data &amp; AI</h3>
+          <p className="text-neon-purple mt-1">SWYNEX Technologies</p>
+          <ul className="list-disc pl-5 mt-4 space-y-2 text-slate-300">
+            <li>Built a Python classifier with TF-IDF and scikit-learn to sort support tickets into billing, technical, account and general categories.</li>
+            <li>Flagged urgent tickets and recommended teams to handle each request.</li>
+            <li>Developed a Flask REST API and web interface for reviewing classifications and draft replies.</li>
+          </ul>
+        </article>
 
         <div className="relative border-l border-white/20 ml-4 md:ml-8 space-y-12 pb-8">
           {education.map((edu, idx) => (

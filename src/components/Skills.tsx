@@ -24,6 +24,7 @@ export default function Skills() {
         { name: "Python", level: "Advanced", desc: "AI/ML pipelines, FastAPI, Flask, data preprocessing" },
         { name: "Java", level: "Advanced", desc: "Object-oriented software & data structures" },
         { name: "JavaScript", level: "Advanced", desc: "Full-stack React.js & Node.js applications" },
+        { name: "SQL", level: "Proficient", desc: "Relational queries and prepared statements" },
         { name: "PHP", level: "Proficient", desc: "Server-side web apps, auth & MySQL integration" },
         { name: "C / C++", level: "Proficient", desc: "System fundamentals & algorithmic problem solving" },
       ]
@@ -36,7 +37,7 @@ export default function Skills() {
         { name: "React.js", level: "Advanced", desc: "Component architecture, hooks & interactive SPAs" },
         { name: "HTML5 & CSS3", level: "Advanced", desc: "Semantic markup, responsive layouts & animations" },
         { name: "Bootstrap", level: "Proficient", desc: "Responsive dashboards & UI component systems" },
-        { name: "Vite & Three.js", level: "Proficient", desc: "Fast frontend builds & interactive 3D workflows" },
+        { name: "Vite", level: "Proficient", desc: "Frontend development and production builds" },
       ]
     },
     {
@@ -55,10 +56,10 @@ export default function Skills() {
       title: "AI & ML Integration",
       icon: <Sparkles className="text-amber-400" size={24} />,
       skills: [
-        { name: "Scikit-learn, XGBoost, LightGBM & CatBoost", level: "Advanced", desc: "Ensemble modeling, Random Forest & Optuna tuning" },
-        { name: "TensorFlow/Keras & EfficientNetB3", level: "Advanced", desc: "Dual-modal deep learning, OpenCV & Grad-CAM" },
+        { name: "scikit-learn, XGBoost & LightGBM", level: "Advanced", desc: "Ticket classification and ensemble modeling" },
+        { name: "TensorFlow & OpenCV", level: "Advanced", desc: "Dual-modal deep learning, OpenCV & Grad-CAM" },
         { name: "OpenAI Whisper & Groq API", level: "Advanced", desc: "Speech-to-text (WER/Levenshtein) & LLM inference" },
-        { name: "SHAP, Hugging Face, Pandas & NumPy", level: "Advanced", desc: "BioGPT, zero-shot NLI & explainable AI analytics" },
+        { name: "Pandas & NumPy", level: "Advanced", desc: "Data preparation and feature engineering" },
       ]
     },
     {

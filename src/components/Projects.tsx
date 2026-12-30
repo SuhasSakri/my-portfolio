@@ -3,48 +3,7 @@ import { motion, AnimatePresence } from 'framer-motion';
 import { ExternalLink, X, MonitorPlay } from 'lucide-react';
 import { FaGithub } from 'react-icons/fa';
 
-const projects = [
-  {
-    id: 1,
-    title: "RetinaVision AI — Cardiovascular Disease Risk Prediction",
-    category: "Dual-Modal AI & Healthcare",
-    image: "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?q=80&w=1000&auto=format&fit=crop",
-    tech: ["Python", "FastAPI", "TensorFlow/Keras", "EfficientNet", "Scikit-learn", "OpenCV", "SHAP", "Hugging Face", "Three.js", "Vite", "ReportLab"],
-    desc: "End-to-end AI-based cardiovascular risk screening system using retinal fundus images and clinical features. Built a two-stage pipeline with OpenCV retinal image validation and EfficientNet + Logistic Regression weighted fusion, AI explainability via Grad-CAM, SHAP, BioGPT, and zero-shot NLI, an interactive Vite + Three.js frontend over FastAPI REST APIs, and automated clinic-style PDF reports.",
-    github: "https://github.com/SuhasSakri",
-    demo: "https://suhas-portfolio-flax.vercel.app"
-  },
-  {
-    id: 2,
-    title: "Accentrix — AI Pronunciation Coach",
-    category: "AI & Full-Stack Microservices",
-    image: "https://images.unsplash.com/photo-1589254065878-42c9da997008?q=80&w=1000&auto=format&fit=crop",
-    tech: ["React.js", "Node.js", "Express.js", "FastAPI", "MongoDB Atlas", "OpenAI Whisper", "JWT"],
-    desc: "Full-stack AI pronunciation coaching platform built on a scalable microservices architecture using React.js, Node.js, Express.js, FastAPI, and MongoDB Atlas. Integrated OpenAI Whisper for real-time speech-to-text processing applying Word Error Rate (WER) and Levenshtein Distance for word-level accuracy analysis, with JWT auth, bcrypt hashing, and secure RESTful APIs.",
-    github: "https://github.com/SuhasSakri",
-    demo: "https://suhas-portfolio-flax.vercel.app"
-  },
-  {
-    id: 3,
-    title: "Laptop Price Predictor & Recommender",
-    category: "Machine Learning & Flask API",
-    image: "https://images.unsplash.com/photo-1550745165-9bc0b252726f?q=80&w=1000&auto=format&fit=crop",
-    tech: ["Python", "Flask", "Streamlit", "scikit-learn", "Pandas", "NumPy", "HTML5", "CSS3"],
-    desc: "Full-stack ML web app to predict laptop prices and recommend options. Trained and deployed a Random Forest Regressor with scikit-learn on 1,000+ laptop records using feature engineering and preprocessing, with RESTful API endpoints powered by Pandas and NumPy; deployed on Render.",
-    github: "https://github.com/SuhasSakri",
-    demo: "https://suhas-portfolio-flax.vercel.app"
-  },
-  {
-    id: 4,
-    title: "GrowRight — AI Health & Nutrition Platform",
-    category: "Full-Stack Health Web App",
-    image: "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?q=80&w=1000&auto=format&fit=crop",
-    tech: ["PHP", "MySQL", "HTML5", "CSS3", "JavaScript", "Bootstrap"],
-    desc: "Full-stack health and nutrition platform for children featuring a relational MySQL schema and dashboards for BMI calculation, fitness routines, and progress tracking. Implemented role-based authentication, PHP password_hash() security, prepared statements against SQL injection, and CRUD-based admin/user management.",
-    github: "https://github.com/SuhasSakri",
-    demo: "https://suhas-portfolio-flax.vercel.app"
-  }
-];
+import { projects } from '../projects';
 
 export default function Projects() {
   const [selectedId, setSelectedId] = useState<number | null>(null);
@@ -141,7 +100,7 @@ export default function Projects() {
                   </motion.h3>
                   
                   <p className="text-gray-300 mb-8 text-lg leading-relaxed">
-                    {selectedProject.desc}
+                    {selectedProject.bullets.join(' ')}
                   </p>
                   
                   <div className="mb-8">
@@ -154,12 +113,12 @@ export default function Projects() {
                   </div>
                   
                   <div className="flex gap-4 pt-4 border-t border-white/10">
-                    <a href={selectedProject.demo} className="px-6 py-2 bg-neon-blue text-black font-bold uppercase tracking-wider text-sm rounded hover:shadow-neon-blue transition-all flex items-center gap-2">
+                    {selectedProject.demo && <a target="_blank" rel="noopener noreferrer" href={selectedProject.demo} className="px-6 py-2 bg-neon-blue text-black font-bold uppercase tracking-wider text-sm rounded hover:shadow-neon-blue transition-all flex items-center gap-2">
                       <ExternalLink size={16} /> Live Demo
-                    </a>
-                    <a href={selectedProject.github} className="px-6 py-2 bg-white/10 text-white font-bold uppercase tracking-wider text-sm rounded hover:bg-white/20 transition-all flex items-center gap-2">
+                    </a>}
+                    {selectedProject.github && <a target="_blank" rel="noopener noreferrer" href={selectedProject.github} className="px-6 py-2 bg-white/10 text-white font-bold uppercase tracking-wider text-sm rounded hover:bg-white/20 transition-all flex items-center gap-2">
                       <FaGithub size={16} /> Source
-                    </a>
+                    </a>}
                   </div>
                 </div>
               </motion.div>

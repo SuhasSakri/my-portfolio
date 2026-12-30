@@ -4,7 +4,7 @@ import { User, Code2, BrainCircuit, Database } from 'lucide-react';
 export default function About() {
   const cards = [
     { icon: <Code2 size={24} />, title: "Full-Stack Web Apps", desc: "React.js, Node.js, Express.js, FastAPI & Flask" },
-    { icon: <BrainCircuit size={24} />, title: "AI/ML Integration", desc: "EfficientNet, XGBoost, Whisper, SHAP & Optuna" },
+    { icon: <BrainCircuit size={24} />, title: "AI/ML Integration", desc: "EfficientNet, XGBoost, Whisper, SHAP & scikit-learn" },
     { icon: <Database size={24} />, title: "APIs & Databases", desc: "RESTful APIs, JWT Auth, MySQL & MongoDB Atlas" }
   ];
 
@@ -31,14 +31,14 @@ export default function About() {
           >
             <div className="rounded-2xl bg-[#0d1119] p-5 sm:p-8">
               <h3 className="text-xl sm:text-2xl font-mono text-white mb-4 flex items-center gap-2">
-                <span className="text-neon-cyan">&gt;</span> Purpose & Vision
+                <span className="text-neon-cyan">&gt;</span> My Background
               </h3>
               <div className="space-y-5 text-slate-300 text-base sm:text-lg leading-7 sm:leading-8">
                 <p>
-                  Computer Science Engineering undergraduate with hands-on experience building full-stack web applications using React.js, Node.js, Express.js, FastAPI, and Flask.
+                  I am a final-year Computer Science Engineering student at Jain College of Engineering and Technology in Hubballi. I build full-stack applications with React, Node.js and Python.
                 </p>
                 <p>
-                  Skilled in RESTful API design, JWT authentication, database design (MySQL, MongoDB), and integrating AI/ML models into production-style applications. Fast learner looking to grow as a software developer by building scalable, user-focused products in a collaborative engineering team.
+                  During my AI internship at SWYNEX Technologies, I built a tool that helps support teams sort tickets and spot urgent requests. My projects also include a pronunciation coach for nine languages and a laptop recommender that ranks options by value.
                 </p>
               </div>
             </div>

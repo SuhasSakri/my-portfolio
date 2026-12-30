@@ -1,3 +1,4 @@
+import { projects as selectedProjects } from '../projects';
 import { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { 
@@ -21,45 +22,6 @@ export default function Resume() {
   const [activeTab, setActiveTab] = useState<'overview' | 'projects' | 'skills' | 'education' | 'certifications'>('overview');
 
   const resumePdfPath = "/Suhas_A_Sakri_Resume.pdf";
-
-  const selectedProjects = [
-    {
-      title: "RetinaVision AI — Cardiovascular Disease Risk Prediction",
-      tech: "Python, FastAPI, TensorFlow/Keras, EfficientNet, Scikit-learn, OpenCV, SHAP, Hugging Face, Three.js, Vite, ReportLab",
-      bullets: [
-        "Developed an end-to-end AI-based cardiovascular risk screening system using retinal fundus images and clinical features.",
-        "Built a two-stage pipeline with OpenCV-based retinal image validation and EfficientNet + Logistic Regression for dual-modal risk prediction using weighted fusion.",
-        "Implemented AI explainability using Grad-CAM, SHAP, BioGPT, and zero-shot NLI to provide interpretable risk factors and clinical insights.",
-        "Developed FastAPI REST APIs and an interactive Vite + Three.js frontend with a multi-step screening workflow and real-time prediction results.",
-        "Automated generation of clinic-style PDF reports containing risk assessment, retinal scans, Grad-CAM heatmaps, SHAP charts, and clinical summaries."
-      ]
-    },
-    {
-      title: "Accentrix — AI Pronunciation Coach",
-      tech: "React.js, Node.js, Express.js, FastAPI, MongoDB Atlas, OpenAI Whisper, JWT",
-      bullets: [
-        "Built a full-stack AI pronunciation coaching platform using React.js, Node.js, Express.js, FastAPI, and MongoDB Atlas on a scalable microservices architecture.",
-        "Integrated OpenAI Whisper for real-time speech-to-text processing, applying Word Error Rate (WER) and Levenshtein Distance for word-level accuracy analysis; implemented JWT auth, bcrypt hashing, and secure RESTful APIs."
-      ]
-    },
-    {
-      title: "Laptop Price Predictor & Recommender",
-      tech: "Python, Flask, Streamlit, HTML5, CSS3, Scikit-learn, Pandas, NumPy",
-      bullets: [
-        "Built a full-stack ML web app to predict laptop prices and recommend options using Python, Flask, Streamlit, HTML5, CSS3.",
-        "Trained and deployed a Random Forest Regressor with scikit-learn on 1,000+ laptop records, applying feature engineering and data preprocessing for accurate price estimation.",
-        "Implemented RESTful API endpoints for real-time prediction and recommendations using Pandas and NumPy; deployed on Render."
-      ]
-    },
-    {
-      title: "GrowRight — AI Health & Nutrition Platform",
-      tech: "PHP, MySQL, HTML5, CSS3, JavaScript, Bootstrap",
-      bullets: [
-        "Built a full-stack health and nutrition platform for children using PHP, MySQL, HTML5, CSS3, JavaScript, and Bootstrap; designed the relational schema and dashboards for BMI calculation, fitness routines, and progress tracking.",
-        "Implemented role-based authentication, PHP password_hash() security, prepared statements against SQL injection, and CRUD-based admin/user management."
-      ]
-    }
-  ];
 
   const certifications = [
     {
@@ -91,11 +53,11 @@ export default function Resume() {
   const languages = ["English", "Kannada", "Hindi"];
 
   const technicalCategories = [
-    { label: "Programming Languages", items: ["Python", "Java", "JavaScript", "PHP", "C", "C++"] },
+    { label: "Programming Languages", items: ["Python", "Java", "JavaScript", "SQL", "PHP", "C", "C++"] },
     { label: "Databases", items: ["MySQL (schema design, prepared statements)", "MongoDB (Atlas, CRUD, aggregation)"] },
     { label: "Backend & APIs", items: ["Node.js", "Express.js", "Flask", "FastAPI", "RESTful API design", "JWT authentication", "REST API integration", "Microservices architecture"] },
-    { label: "Frontend", items: ["React.js", "HTML5", "CSS3", "Bootstrap"] },
-    { label: "AI/ML Integration", items: ["scikit-learn", "XGBoost", "LightGBM", "CatBoost", "EfficientNetB3", "Optuna", "OpenAI Whisper", "Groq API"] },
+    { label: "Frontend", items: ["React.js", "Vite", "HTML5", "CSS3", "Bootstrap"] },
+    { label: "AI/ML", items: ["scikit-learn", "TensorFlow", "XGBoost", "LightGBM", "OpenCV", "Whisper", "Pandas", "NumPy"] },
     { label: "Tools & Platforms", items: ["Git", "GitHub", "Postman", "VS Code", "Streamlit", "WAMP", "Android Studio"] }
   ];
 
@@ -230,7 +192,7 @@ export default function Resume() {
               <FileText className="mx-auto text-neon-purple mb-3" size={32} />
               <h4 className="text-white font-bold mb-2">Original Resume Document</h4>
               <p className="text-gray-400 text-xs mb-4">
-                Download the exact PDF document (`Suhas_A_Sakri_Resume.pdf`) to share with recruiters or employers.
+                Download my software developer resume as a PDF.
               </p>
               <a
                 href={resumePdfPath}
@@ -259,7 +221,7 @@ export default function Resume() {
                       <Sparkles className="text-neon-cyan" size={24} /> Professional Summary
                     </h3>
                     <p className="text-gray-300 leading-relaxed text-base bg-white/5 p-5 rounded-xl border border-white/5">
-                      Computer Science Engineering undergraduate with hands-on experience building full-stack web applications using React.js, Node.js, Express.js, FastAPI, and Flask. Skilled in RESTful API design, JWT authentication, database design (MySQL, MongoDB), and integrating AI/ML models into production-style applications. Fast learner looking to grow as a software developer by building scalable, user-focused products in a collaborative engineering team.
+                      Final-year Computer Science Engineering student with experience building full-stack applications in React, Node.js and Python. Built a support ticket triage tool during an AI internship at SWYNEX Technologies. Skilled in REST APIs, SQL and machine learning.
                     </p>
                   </div>
 
@@ -268,15 +230,15 @@ export default function Resume() {
                     <div className="grid sm:grid-cols-2 gap-4">
                       <div className="p-4 rounded-xl bg-white/5 border border-white/5 hover:border-neon-blue/40 transition-colors">
                         <div className="text-neon-blue font-bold text-lg mb-1">Explainable AI & Deep Learning</div>
-                        <p className="text-gray-400 text-xs">Built RetinaVision AI with EfficientNet, OpenCV, Grad-CAM, SHAP, BioGPT, and Vite + Three.js.</p>
+                        <p className="text-gray-400 text-xs">Used Grad-CAM and SHAP to show how retinal images and clinical features influenced risk estimates.</p>
                       </div>
                       <div className="p-4 rounded-xl bg-white/5 border border-white/5 hover:border-neon-purple/40 transition-colors">
                         <div className="text-neon-purple font-bold text-lg mb-1">Full-Stack & REST APIs</div>
                         <p className="text-gray-400 text-xs">Developed microservices and secure web apps with React.js, Node.js, Express.js, FastAPI, Flask, PHP, MySQL & MongoDB Atlas.</p>
                       </div>
                       <div className="p-4 rounded-xl bg-white/5 border border-white/5 hover:border-neon-cyan/40 transition-colors">
-                        <div className="text-neon-cyan font-bold text-lg mb-1">Speech & ML Systems</div>
-                        <p className="text-gray-400 text-xs">Integrated OpenAI Whisper (WER & Levenshtein Distance) and trained scikit-learn Random Forest models on 1,000+ records.</p>
+                        <div className="text-neon-cyan font-bold text-lg mb-1">AI Internship at SWYNEX</div>
+                        <p className="text-gray-400 text-xs">Built a Flask app that classifies support tickets, flags urgent requests and suggests teams. Remote, Sep to Oct 2026.</p>
                       </div>
                       <div className="p-4 rounded-xl bg-white/5 border border-white/5 hover:border-emerald-400/40 transition-colors">
                         <div className="text-emerald-400 font-bold text-lg mb-1">Academic Excellence</div>
@@ -309,10 +271,10 @@ export default function Resume() {
                         <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-3">
                           <h4 className="text-xl font-bold text-white">{proj.title}</h4>
                           <span className="text-neon-cyan font-mono text-xs px-3 py-1 bg-white/5 rounded-full border border-white/10">
-                            {proj.tech.split(',')[0]}
+                            {proj.tech[0]}
                           </span>
                         </div>
-                        <p className="text-xs font-mono text-neon-blue mb-4">{proj.tech}</p>
+                        <p className="text-xs font-mono text-neon-blue mb-4">{proj.tech.join(', ')}</p>
                         <ul className="space-y-2">
                           {proj.bullets.map((b, bIdx) => (
                             <li key={bIdx} className="text-gray-300 text-sm flex items-start gap-2 leading-relaxed">

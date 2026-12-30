@@ -11,9 +11,9 @@ export default function Hero({paused}:{paused:boolean}) {
         </div>
         <h1 className="text-[clamp(2rem,11vw,5.5rem)] lg:text-[clamp(4rem,6.7vw,5.6rem)] leading-[1.08] tracking-[-.045em] font-black text-transparent bg-clip-text bg-gradient-to-r from-neon-blue via-white to-neon-purple">SUHAS A SAKRI</h1>
         <h2 className="text-[clamp(1rem,1.75vw,1.5rem)] text-slate-200 font-mono leading-relaxed">
-          <span className="text-neon-cyan">&gt;</span> Full-Stack Developer | <span className="inline-block">AI/ML Enthusiast<span className="animate-pulse text-neon-blue">_</span></span>
+          <span className="text-neon-cyan">&gt;</span> Aspiring Software Developer | <span className="inline-block">Full-Stack & AI<span className="animate-pulse text-neon-blue">_</span></span>
         </h2>
-        <p className="max-w-lg text-slate-300 text-base sm:text-lg leading-relaxed">I build full-stack applications and AI-powered solutions that solve real-world problems.</p>
+        <p className="max-w-lg text-slate-300 text-base sm:text-lg leading-relaxed">I am a final-year Computer Science Engineering student building web apps with React, Node.js and Python.</p>
         <div className="grid grid-cols-2 gap-2 sm:gap-4 w-full max-w-md mt-1 text-xs sm:text-base font-bold">
           <a href="#projects" className="flex gap-1 sm:gap-2 items-center justify-center min-h-12 rounded-lg bg-neon-cyan text-black hover:shadow-neon-cyan">Explore My Work <ArrowUpRight size={16}/></a>
           <a href="/Suhas_A_Sakri_Resume.pdf" download className="flex gap-2 items-center justify-center min-h-12 rounded-lg border border-neon-cyan/60 text-neon-cyan bg-neon-cyan/5 hover:bg-neon-cyan/15"><Download size={16}/> Download CV</a>
